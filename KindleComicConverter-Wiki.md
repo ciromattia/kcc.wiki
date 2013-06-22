@@ -1,1 +1,0 @@
-### [Other devices](Other-devices)
