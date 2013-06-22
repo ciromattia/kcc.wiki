@@ -12,6 +12,9 @@ This model don't have any zoom options but is still usable if high quality sourc
 
 **Additional instructions:**
 1. Tap center of the screen. A menu should pop up on the bottom of the screen.
+
 2. Select _Text_.
+
 3. On the bottom-right, check the box labeled _Publisher Defaults_.
+
 ***
