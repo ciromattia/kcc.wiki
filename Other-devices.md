@@ -11,6 +11,7 @@ This model don't have any zoom options but is still usable if high quality sourc
 * All other: Disabled
 
 **Additional instructions:**
+
 1. Tap center of the screen. A menu should pop up on the bottom of the screen.
 
 2. Select _Text_.
