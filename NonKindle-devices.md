@@ -19,3 +19,5 @@ This model don't have any zoom options but is still usable if high quality sourc
 3. On the bottom-right, check the box labeled _Publisher Defaults_.
 
 ***
+
+If you successfully tested KCC on some other Non-Kindle device **let us know!**
