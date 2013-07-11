@@ -7,7 +7,7 @@ If you successfully tested KCC on some other Non-Kindle device **let us know!**
 
 Only portrait mode. No zoom options are available but they are not needed if high quality source files are used and screen is large enough.
 
-**Used settings:**
+**KCC settings:**
 * Profile: Other
 * Target format: EPUB
 * Horizontal mode: A matter of taste.
@@ -28,7 +28,7 @@ Only portrait mode. No zoom options are available but they are not needed if hig
 
 This model don't have any zoom options but is still usable if high quality source files are used.
 
-**Used settings:**
+**KCC settings:**
 * Profile: Other
 * Target format: EPUB
 * Horizontal mode: A matter of taste.
