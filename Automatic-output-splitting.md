@@ -9,4 +9,5 @@ For now **KCC** support three of them:
 ![Three](http://kcc.vulturis.eu/img/FS3.png)
 
 **The above-mentioned naming conventions are NOT necessary. Only structure matter.**
+
 If none of these structures will be used creating MOBI file might fail.
