@@ -1,6 +1,6 @@
 Due to limitations of **KindleGen** - tool used by **KCC** to create _MOBI_ files - maximal size of output file is highly limited.
 
-Fortunately **KCC** will automatically split tasks into multiple _MOBI_ files **if** provided directories with images will have an appropriate structure.
+Fortunately **KCC** will automatically split tasks into multiple _MOBI_ files if provided directories with images will have an appropriate structure.
 
 For now **KCC** support three of them:
 
