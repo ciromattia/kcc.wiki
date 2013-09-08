@@ -40,7 +40,7 @@ Firmware version 1.4+ is required. CBZ files are used as Nook Color parse them b
 
 **Additional instructions:**
 
-1. If horizontal mode is used turn off _Auto-rotate screen_ option in Nook settings.
+1. If _Horizontal mode_ is used turn off _Auto-rotate screen_ option in Nook settings.
 
 ***
 
