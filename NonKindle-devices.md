@@ -32,7 +32,7 @@ Firmware version 1.4+ is required. CBZ files are used as Nook Color parse them b
 * Profile: Other
 * Target format: CBZ
 * Horizontal mode: A matter of taste.
-* Gamma: Auto (or 1.0 if image will be too dark)
+* Gamma: Auto (or 1.0 if image is too dark)
 * Color mode: Enabled
 * Width: 600
 * Height: 940
