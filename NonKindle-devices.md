@@ -23,6 +23,27 @@ Only portrait mode. No zoom options are available but they are not needed if hig
 
 ***
 
+### Nook Color
+**Tested by wzrds3**
+
+Firmware version 1.4+ is required. CBZ files are used as Nook Color parse them better than EPUB filled with images.
+
+**KCC settings:**
+* Profile: Other
+* Target format: CBZ
+* Horizontal mode: A matter of taste.
+* Gamma: Auto (or 1.0 if image will be too dark)
+* Color mode: Enabled
+* Width: 600
+* Height: 940
+* All other: Disabled
+
+**Additional instructions:**
+
+1. If horizontal mode is used turn off _Auto-rotate screen_ option in Nook settings.
+
+***
+
 ### Nook Simple Touch
 **Tested by Daktyl198**
 
