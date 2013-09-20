@@ -53,8 +53,8 @@ This model don't have any zoom options but is still usable if high quality sourc
 * Profile: Other
 * Target format: EPUB
 * Horizontal mode: A matter of taste.
-* Width: 595
-* Height: 795
+* Width: 600
+* Height: 715
 * All other: Disabled
 
 **Additional instructions:**
