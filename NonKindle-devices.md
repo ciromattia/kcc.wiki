@@ -66,3 +66,18 @@ This model don't have any zoom options but is still usable if high quality sourc
 3. On the bottom-right, check the box labeled _Publisher Defaults_.
 
 ***
+
+### Sony PRS-T3
+**Tested by Wimi_Bussard**
+
+Due to lack of downscaling images can't be larger than the screen. That cause low quality of zoom.
+
+**KCC settings:**
+* Profile: Other
+* Target format: EPUB
+* Horizontal mode: A matter of taste.
+* Width: 758
+* Height: 934
+* All other: Disabled
+
+***
