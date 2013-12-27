@@ -81,3 +81,18 @@ Due to lack of downscaling images can't be larger than the screen. That cause lo
 * All other: Disabled
 
 ***
+
+### Tolino Shine
+**Tested by Vasilij Schneidermann**
+
+The epub reader does not support zooming and displays the images in a viewport with the dimensions 692x923px.
+
+**KCC settings:**
+* Profile: Other
+* Target format: EPUB
+* Horizontal mode: A matter of taste.
+* Width: 692
+* Height: 923
+* All other: Disabled
+
+***
