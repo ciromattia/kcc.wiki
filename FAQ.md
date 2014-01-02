@@ -1,11 +1,11 @@
-**Kindle automatically zoom every corner of page. How I can disable that?**
-
+### Kindle automatically zoom every corner of page. How I can disable that?
 Panel View can be disabled directly on Kindle. There is no KCC option to do that. Additionally there is no way to disable automatic start of Panel View after opening the book.
 
-**Images inside CBZ/EPUB/MOBI created by KCC don't look very well on my PC. Did I do something wrong?**
-
+### Images inside CBZ/EPUB/MOBI created by KCC don't look very well on my PC. Did I do something wrong?
 No. KCC output is optimized for E-INK displays. It should look too dark on normal screens. 
 
-**Panel View on most of pages still show margins. How I can fix it?**
-
+### Panel View on most of pages still show margins. How I can fix it?
 It is caused by poor quality of source files. If margins are not cleaned properly - have shades or are grainy - then KCC margin autodetection will fail.
+
+### Some pages containing small images don't have Panel View. It is normal?
+Yes. If _Stretch/Upscale_ option is off Panel View is trying to display image in its original size. So when original image size was smaller than screen resolution then Panel View will be disabled.
