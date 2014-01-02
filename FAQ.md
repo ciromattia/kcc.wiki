@@ -8,4 +8,4 @@ No. KCC output is optimized for E-INK displays. They should look too dark and ja
 It is caused by poor quality of source files. If margins are not cleaned properly - have shades or are grainy - then KCC margin autodetection will fail.
 
 #### Some pages containing small images don't have Panel View. It is normal?
-Yes. If _Stretch/Upscale_ option is off Panel View is trying to display image in its original size. So when original image size was smaller than screen resolution then Panel View will be disabled.
+Yes. If _Stretch/Upscale_ option is off Panel View is trying to display image in its original size. So when original image was smaller than screen resolution then Panel View will be disabled.
