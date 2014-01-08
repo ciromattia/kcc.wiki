@@ -14,3 +14,6 @@
 * Uploading KCC output with Calibre will remove *Personal* tag from cover.
 * **Don't convert files created by KCC with Calibre!** Any conversion process will corrupt the file!
 * Don't use Calibre reader to preview files created by KCC. It can't parse them correctly.
+
+### Hardware:
+* If you use **Kindle Keyboard** you **must** update firmware to version 3.4. Otherwise it will not be able open MOBI files created by KCC.
