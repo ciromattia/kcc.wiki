@@ -18,4 +18,5 @@
 ### Hardware:
 * **Automatic zoom of every corner can be only disabled directly on Kindle.** There is no KCC option to do that.
 * If you use **Kindle Keyboard** you **must** update firmware to version 3.4. Otherwise it will not be able open MOBI files created by KCC.
+* Some **Kobo** reader applications can't properly open CBZ file created by KCC. If you have any problems with page order - try other application. 
 * Using high/ultra quality output option with Kindle Fire HD/HDX in most cases is just waste of space.
