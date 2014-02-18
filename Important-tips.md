@@ -2,7 +2,6 @@
 * **All options have additional description in tooltip.**
 * Use high quality source files. **This little detail have a major impact on the final result.**
 * **Read** tooltip of _High/Ultra quality_ option. There are many important informations there.
-* If pages have too big margins when _High quality_ option is on - enable upscaling.
 * All subdirectories in input directory/archive will be parsed too.
 * When converting images smaller than device resolution remember to enable upscaling.
 * The first image found will be set as the comic's cover.
