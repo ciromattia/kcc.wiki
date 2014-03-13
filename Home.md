@@ -13,4 +13,4 @@
 ## Other
 
 * [[Calibre plugin|Calibre plugin]]
-* [[CKnown issues|Known issues]]
+* [[Known issues|Known issues]]
