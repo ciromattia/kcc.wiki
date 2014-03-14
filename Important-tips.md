@@ -6,6 +6,7 @@
 * When converting images smaller than device resolution remember to enable upscaling.
 * The first image found will be set as the comic's cover.
 * All files/directories will be added to EPUB/CBZ in alphabetical order.
+* Files created by KCC **might** be corrupted if they are send to Kindle through Amazon Cloud.
 * PDF support is symbolic. KCC can only extract JPG images from them.
 * ComicRack metadata will be parsed only if they are saved in *ComicInfo.xml* file.
 
