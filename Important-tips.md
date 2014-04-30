@@ -3,7 +3,7 @@
 * Use high quality source files. **This little detail have a major impact on the final result.**
 * **Read** tooltip of _High/Ultra quality_ option. There are many important informations there.
 * All subdirectories in input directory/archive will be parsed too.
-* When converting images smaller than device resolution remember to enable upscaling.
+* When converting images smaller than device resolution enabling upscaling might be good idea.
 * The first image found will be set as the comic's cover.
 * All files/directories will be added to EPUB/CBZ in alphabetical order.
 * Files created by KCC **might** be corrupted if they are send to Kindle through Amazon Cloud.
