@@ -4,6 +4,6 @@ Fortunately **KCC** will automatically split tasks into multiple _MOBI_ files **
 For now **KCC** support three directory structures. If none of these structures will be used creating MOBI file might fail.
 **Naming conventions listed below are NOT necessary. Only structure matter.**
 
-If input directory have more than 250MB and variant with volume directories will be used **KCC** will create separate MOBI for each volume.
+If input directory have more than 300MB and variant with volume directories will be used **KCC** will create separate MOBI for each volume.
 
 ![FS](http://kcc.vulturis.eu/img/FS.png)
