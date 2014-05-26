@@ -4,15 +4,13 @@
 * **Read** tooltip of _High/Ultra quality_ option. There are many important informations there.
 * All subdirectories in input directory/archive will be parsed too.
 * When converting images smaller than device resolution enabling upscaling might be good idea.
-* The first image found will be set as the comic's cover.
+* The first image found will be set as the comics cover.
 * All files/directories will be added to EPUB/CBZ in alphabetical order.
-* Files created by KCC **might** be corrupted if they are send to Kindle through Amazon Cloud.
 * PDF support is symbolic. KCC can only extract JPG images from them.
 * ComicRack metadata will be parsed only if they are saved in *ComicInfo.xml* file.
 
 ### Calibre:
 * Calibre can be used to upload files created by KCC.
-* Uploading KCC output with Calibre will remove *Personal* tag from cover.
 * **Don't convert files created by KCC with Calibre!** Any conversion process will corrupt the file!
 * Don't use Calibre reader to preview files created by KCC. It can't parse them correctly.
 
