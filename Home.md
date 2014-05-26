@@ -1,6 +1,7 @@
 ## Get Started
 
 * [[Quick start guide|Quick start guide]]
+* [[Uploading KCC output|Uploading KCC output]]
 * [[Important tips|Important tips]]
 * [[FAQ|FAQ]]
 
