@@ -10,7 +10,7 @@ On newer Kindle models cover will **not** be displayed in library view.
 #### [Calibre](http://calibre-ebook.com/)
 
 Normal upload through Calibre work correctly. **Don't convert KCC output - Calibre will corrupt the file!**
-On newer Kindle models cover will be displayed **only if cover is added to Calibre book record** before upload.
+On newer Kindle models cover will be displayed **only** if it is added to Calibre book record before upload.
 
 #### [KindleButler](https://github.com/AcidWeb/KindleButler)
 
