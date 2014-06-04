@@ -1,6 +1,6 @@
 ## Kindle
 
-There are currently 4 methods to upload ready file to Kindle. The book will work regardless of the chosen method.
+There are currently five methods to upload ready file to Kindle. The book will work regardless of the chosen method.
 
 #### Manual USB upload
 
@@ -15,6 +15,10 @@ On newer Kindle models cover will be displayed **only** if it is added to Calibr
 #### [KindleButler](https://github.com/AcidWeb/KindleButler)
 
 Both USB and SSH upload is working correctly. In both cases cover will be displayed in library view on newer Kindle models.
+
+#### KCC content server
+
+After successful conversion use Kindle web browser to access KCC content server. It is working on port 4242. Kindle web browser don't show any download progress so be patient. On newer Kindle models cover will **not** be displayed in library view.
 
 #### Send to Kindle
 
