@@ -22,7 +22,7 @@ After successful conversion don't close KCC and use Kindle web browser to access
 
 #### Send to Kindle
 
-As long MOBI is smaller than 50MB this method **should** work correctly. Book will be marked as _Personal_ and covers will be missing in library view.
+As long MOBI is smaller than 50MB this method **should** work correctly. Book will be marked as _Personal_ and cover will be missing in library view.
 
 ## Non-Kindle
 
