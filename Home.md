@@ -8,6 +8,7 @@
 ## Features
 
 * [[Automatic output splitting|Automatic output splitting]]
+* [[Manga Cover Database support|Manga Cover Database support]]
 * [[ComicRack metadata|ComicRack metadata]]
 * [[Non-Kindle devices|NonKindle devices]]
 
