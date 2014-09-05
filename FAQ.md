@@ -1,5 +1,5 @@
 #### Why option to create MOBI is not available?
-[KindleGen](http://www.amazon.com/gp/feature.html?docId=1000765211) is missing. Download it and place KindleGen.exe in KCC directory. On Linux/OS X place it in `/usr/local/bin`.
+[KindleGen](http://www.amazon.com/gp/feature.html?docId=1000765211) is missing. Download it and place KindleGen.exe in KCC directory. On Linux/OS X place it in `/usr/local/bin`. You may need to restart KCC after adding KindleGen.
 
 #### Kindle automatically zoom every corner of page. How I can disable that?
 Panel View can be disabled directly on Kindle. There is no KCC option to do that. Additionally there is no way to disable automatic start of Panel View after opening the book.
