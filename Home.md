@@ -1,8 +1,7 @@
 ## Get Started
 
-* [[Quick start guide|Quick start guide]]
-* [[Uploading output files|Uploading output files]]
 * [[Important tips|Important tips]]
+* [[Uploading output files|Uploading output files]]
 * [[FAQ|FAQ]]
 
 ## Features
