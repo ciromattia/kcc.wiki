@@ -18,6 +18,3 @@ You need the same dependencies which are needed to [run the sources](https://git
 
 #### Linux version of KCC tells me that every source image is corrupted. How I can fix it?
 It is caused by broken Pillow installation. Make sure it is compiled with JPEG and PNG support.
-
-#### I can't find proper volume covers for my Manga. Any recommendations? 
-[Yes.](http://manga.joentjuh.nl/)
