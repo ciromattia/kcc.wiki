@@ -1,7 +1,7 @@
 ### General:
 * **All options have additional description in tooltip.**
 * Use high quality source files. **This little detail have a major impact on the final result.**
-* **Read** tooltip of _High/Ultra quality_ option. There are many important informations there.
+* _High/Ultra quality_ option only impact quality of Panel View/zoom.
 * All subdirectories in input directory/archive will be parsed too.
 * When converting images smaller than device resolution enabling upscaling might be good idea.
 * The first image found will be set as the comics cover.
@@ -19,4 +19,3 @@
 * **Automatic zoom of every corner can be only disabled directly on Kindle.** There is no KCC option to do that.
 * If you use **Kindle Keyboard** you **must** update firmware to version 3.4. Otherwise it will not be able open MOBI files created by KCC.
 * EPUBs created for **Kobo** work correctly only in full screen mode.
-* Using high/ultra quality output option with Kindle Fire in most cases is just waste of space.
