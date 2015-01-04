@@ -1,6 +1,6 @@
 ### General:
 * **All options have additional description in tooltip.**
-* Use high quality source files. **This little detail have a major impact on the final result.**
+* Use high quality source files. **It have a major impact on the final result.**
 * _High/Ultra quality_ option only impact quality of Panel View/zoom.
 * All subdirectories in input directory/archive will be parsed too.
 * When converting images smaller than device resolution enabling upscaling might be good idea.
