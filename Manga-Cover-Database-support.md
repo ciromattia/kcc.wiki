@@ -4,6 +4,7 @@ To use this feature [MCD](http://mcd.iosphe.re/) or [MU](https://www.mangaupdate
 ![](http://i.imgur.com/weKmose.jpg)
 
 **ID** can be found in URL after finding series in MCD database:
+
 `http://mcd.iosphe.re/manga/12345/`
 
 `https://www.mangaupdates.com/series.html?id=12345`
