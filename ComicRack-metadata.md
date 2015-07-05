@@ -3,6 +3,7 @@ Currently following [ComicRack](http://comicrack.cyolito.com/) metadata fields a
 * _Volume_ number and chapter _Number_ is added to book title.
 * People defined in fields: _Writer_, _Penciller_, _Inker_ and _Colorist_ will be used as book authors.
 * Bookmarks will be used as chapters if input archive have flat directory structure.
+* _Summary_ field will be used as book description.
 
 KCC have build-in simple metadata editor.
 
