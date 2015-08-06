@@ -96,3 +96,15 @@ The EPUB reader does not support zooming.
 * All other: Disabled
 
 ***
+
+### Cybook Bookeen Ocean
+**Tested by Alex Preoteasa**
+
+* Profile: Other
+* Target Format: EPUB
+* Horizontal Mode: I prefer it on, up to you.
+* Width: 820
+* Height: 950
+* W/B margins: I prefer checked, makes it easy to further optimize scaling.
+
+This produces a usable file for an 8" 768*1024-resolution e-reader.
