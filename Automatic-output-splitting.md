@@ -5,7 +5,7 @@ For now KCC support three directory structures. If none of these structures will
 
 Additionally directory structure is used to generate table of contents.
 
-![FS](http://kcc.vulturis.eu/img/FS.png)
+![FS](http://i.imgur.com/NY8MZAl.png)
 
 
 **Variant A** - Output will be divided into ~400MB parts.
