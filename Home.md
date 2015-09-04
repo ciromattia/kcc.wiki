@@ -13,5 +13,6 @@
 
 ## Other
 
+* [[Error messages|Error messages]]
 * [[Calibre plugin|Calibre plugin]]
 * [[Known issues|Known issues]]
