@@ -1,5 +1,3 @@
-The most frequent reasons of errors.
-
 ### Failed to prepare a workspace
 * Source files or directories use too long names.
 * Third party application is blocking KCC temporary files in some way.
