@@ -8,6 +8,7 @@
 
 * [[Automatic output splitting|Automatic output splitting]]
 * [[Automatic cover upload|Automatic cover upload]]
+* [[HQ mode|HQ mode]]
 * [[ComicRack metadata|ComicRack metadata]]
 * [[Manga Cover Database support|Manga Cover Database support]]
 * [[Non-Kindle devices|NonKindle devices]]
