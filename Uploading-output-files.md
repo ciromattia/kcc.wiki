@@ -5,7 +5,7 @@ There are currently five methods to upload ready file to Kindle. The book will w
 #### Manual USB upload
 
 Just drop MOBI to _Documents_ folder on your Kindle.
-On newer Kindle models covers will **not** be displayed in library view.
+On newer Kindle models covers will **not** be displayed in library view unless cover cache was [[correctly updated|Automatic cover upload]].
 
 #### [Calibre](http://calibre-ebook.com/)
 
@@ -15,10 +15,6 @@ On newer Kindle models covers will be displayed **only** if they are added to Ca
 #### [KindleButler](https://github.com/AcidWeb/KindleButler)
 
 Both USB and SSH upload is working correctly. In both cases covers will be displayed in library view on newer Kindle models.
-
-#### KCC content server
-
-After successful conversion don't close KCC and use Kindle web browser to access content server. It is working on port 4242. Kindle browser don't show any download progress so be patient. On newer Kindle models covers will **not** be displayed in library view.
 
 #### Send to Kindle
 
