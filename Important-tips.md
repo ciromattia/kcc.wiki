@@ -4,7 +4,7 @@
 * Don't remove your source files! Conversion is irreversible. 
 * When converting images smaller than device resolution enabling _Upscale_ option is highly recommended.
 * All subdirectories in input directory/archive will be parsed too.
-* The first image found will be set as the comics cover.
+* The first image found will be set as the book cover.
 * All files/directories will be added to EPUB/CBZ in alphabetical order.
 * PDF support is symbolic. KCC can only extract JPG images from them.
 * ComicRack metadata will be parsed only if they are saved in *ComicInfo.xml* file.
