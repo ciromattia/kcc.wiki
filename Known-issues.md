@@ -1,3 +1,4 @@
 * **[All]** _Add directory_ button don't support multiselection. QT limitation.
-* **[Windows]** Conversion of directories or archives that use very long file or directory names might fail.
+* **[Windows]** Windows XP is not supported. 
+* **[OS X]** Apple hardware using Core2Duo CPU is not supported.
 * **[OS X]** File association mechanism is currently disabled.
