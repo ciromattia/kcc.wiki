@@ -20,6 +20,16 @@ Both USB and SSH upload is working correctly. In both cases covers will be displ
 
 As long MOBI is smaller than 50MB this method **should** work correctly. Book will be marked as _Personal_ and cover will be missing in library view.
 
-## Non-Kindle
+## Kobo
+
+#### Manual USB upload
+
+Upload it like normal book.
+
+#### [Calibre](http://calibre-ebook.com/)
+
+Before adding KCC output to Calibre library change file extension from `.kepub.epub` to `.kepub`. After that change upload should work correctly ([more details](https://github.com/ciromattia/kcc/issues/184#issuecomment-173199127)).
+
+## Other
 
 Just use normal methods available for your device.
