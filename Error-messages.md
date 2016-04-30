@@ -23,9 +23,3 @@
 
 ### Target directory is not writable
 * KCC don't have rights to create files in directory containing source files.
-
-### Failed to open source file/directory
-* For unknown reasons source files are not available.
-
-### Failed to remove/move the file
-* Third party application is blocking KCC temporary files in some way.
