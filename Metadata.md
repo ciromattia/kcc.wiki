@@ -32,6 +32,6 @@ After you've finished adding metadata to your Comic Book package, you can import
   * The title field will be generated based on the **Series** and **Volume** fields (rather than on the _name of the top level folder_)
   * The author field will be generated based on the **Writer** field
 * For EPUB files:
-** ???
+  * ???
 
 **NOTE**: _You will not be able to do further conversions to KCC generated MOBI or EPUB files, as this tends to corrupt the files._
