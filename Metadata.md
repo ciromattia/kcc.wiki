@@ -30,10 +30,7 @@ Your Comic Book package metadata can also be edited using tools like ComicTagger
 ## MOBI and EPUB conversion
 
 After you've finished adding metadata to your Comic Book package, you can import the package into KCC normally and convert it into a MOBI or EPUB file. In particular:
-* For MOBI files:
-  * The title field will be generated based on the **Series** and **Volume** fields (rather than on the _name of the top level folder_)
-  * The author field will be generated based on the **Writer** field
-* For EPUB files:
-  * ???
+ * The title field will be generated based on the **Series, Volume, and Number** fields (rather than on the _name of the top level folder_)
+ * The author field will be generated based on the **Writer, Penciller, Inker and Colorist** fields (rather than defaulting to KCC)
 
 **NOTE**: _You will not be able to do further conversions to KCC generated MOBI or EPUB files, as this tends to corrupt the files._
