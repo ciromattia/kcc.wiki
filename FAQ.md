@@ -1,7 +1,7 @@
 #### Why option to create MOBI is not available?
 [KindleGen](http://www.amazon.com/gp/feature.html?docId=1000765211) is missing.
 * **Windows** - Download it and place `kindlegen.exe` in KCC directory.
-* **OS X** - Install it using [Brew](http://brew.sh/): `brew install homebrew/binary/kindlegen`.
+* **OS X** - Install it using [Brew](http://brew.sh/): `brew cask install kindlegen`.
 * **Linux** - Download it and place `kindlegen` executable in `/usr/local/bin`.
 
 #### Kindle automatically zoom every corner of page. How I can disable that?
