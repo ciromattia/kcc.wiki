@@ -27,3 +27,6 @@
 
 ### Target directory is not writable
 * KCC don't have rights to create files in directory containing source files.
+
+### Not enough disk space to perform conversion.
+* There is not enough space on disk that store temporary files.
