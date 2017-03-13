@@ -18,3 +18,6 @@ Yes. If _Stretch/Upscale_ option is off and original image is smaller than scree
 
 #### Why Kindle Fire family and Kindle for Android is not supported anymore?
 There is no reason to convert content for non E-Ink Android devices. There are dozens of programs that allow to read comics/manga on them already. My personal recommendation: [Perfect Viewer](https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) ([Amazon App Store](http://www.amazon.com/RookieStudio-Perfect-Viewer/dp/B005XN0SGU/))
+
+#### I have lush imagination or Kindle use more battery power when reading manga?
+Yes, it does. Even more when you read Webtoon.
