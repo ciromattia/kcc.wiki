@@ -12,7 +12,7 @@
 ### Metadata:
 * Build-in editor should be used only with archives **not** created by KCC. Workflow: Files -> KCC -> CBZ -> KCC -> MOBI will **not** produce valid output.
 
-## Webtoon:
+### Webtoon:
 * KCC support both cut and uncut chapters. In second case program expect parts of single chapter per directory.
 
 ### Calibre:
