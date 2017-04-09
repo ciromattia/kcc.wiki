@@ -8,6 +8,7 @@
 
 * [[Automatic output splitting|Automatic output splitting]]
 * [[Automatic cover upload|Automatic cover upload]]
+* [[HQ Panel View|HQ Panel View]]
 * [[Metadata|Metadata]]
 * [[ComicRack metadata|ComicRack metadata]]
 * [[Manga Cover Database support|Manga Cover Database support]]
