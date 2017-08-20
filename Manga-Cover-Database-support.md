@@ -1,4 +1,4 @@
-KCC can automatically download covers for manga. Additionally if input file use [[C variant|Automatic output splitting]] every volume will get proper cover. 
+KCC can automatically download covers for manga. Additionally, if input file uses [[C variant|Automatic output splitting]] every volume will get proper cover. 
 
 To use this feature [MCD](http://mcd.iosphe.re/) or [MU](https://www.mangaupdates.com/) **series ID** must be added to [[metadata|ComicRack metadata]] using build-in editor or ComicRack:
 
