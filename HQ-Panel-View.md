@@ -1,5 +1,5 @@
 This mode will increase quality of Panel View if source image resolution is bigger than target device resolution. 
-But it can also introduce a small blur of page when it is not zoomed in.
+But it can also introduce a small blur of the page when it is not zoomed in.
 
 **It is intended for Kindle e-readers with 167 ppi and 212 ppi screen.**
 
