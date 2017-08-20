@@ -1,6 +1,6 @@
 ### General:
-* **All options have additional description in tooltip.**
-* Use high quality source files. **It has a major impact on the final result.**
+* **All options have the additional description in a tooltip.**
+* Use high-quality source files. **It has a major impact on the final result.**
 * Don't remove your source files! Conversion is irreversible. 
 * When converting images smaller than device resolution enabling _Upscale_ option is highly recommended.
 * All subdirectories in input directory/archive will be parsed too.
@@ -13,7 +13,7 @@
 * Build-in editor should be used only with archives **not** created by KCC. Workflow: Files -> KCC -> CBZ -> KCC -> MOBI will **not** produce valid output.
 
 ### Webtoon:
-* KCC support both cut and uncut chapters. In second case program expect parts of single chapter per directory.
+* KCC support both cut and uncut chapters. In second case program expects parts of a single chapter per directory.
 
 ### Calibre:
 * Calibre can be used to upload files created by KCC.
@@ -24,5 +24,5 @@
 ### Hardware:
 * **Panel View (automatic zoom) can be only disabled directly on Kindle.** There is no KCC option to do that.
 * If you use any newer **Kindle** firmware 5.8.5+ is highly recommended.
-* If you use **Kindle Keyboard** you **must** update firmware to version 3.4+. Otherwise it will not be able open MOBI files created by KCC.
+* If you use **Kindle Keyboard** you **must** update the firmware to version 3.4+. Otherwise, it will not be able open MOBI files created by KCC.
 * If you use any **Kobo** reader and page is cut in half - upgrade your firmware.
