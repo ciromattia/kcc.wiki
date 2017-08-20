@@ -1,6 +1,6 @@
 ## Kindle
 
-There are currently five methods to upload ready file to Kindle. The book will work regardless of the chosen method.
+There are currently five methods to upload a ready file to Kindle. The book will work regardless of the chosen method.
 
 #### Manual USB upload
 
@@ -9,12 +9,12 @@ On newer Kindle models covers will **not** be displayed in library view unless c
 
 #### [Calibre](http://calibre-ebook.com/)
 
-Normal upload through Calibre work correctly. **Don't convert KCC output - Calibre will corrupt the file!**
+Normal upload through Calibre works correctly. **Don't convert KCC output - Calibre will corrupt the file!**
 On newer Kindle models covers will be displayed **only** if they are added to Calibre book record before upload.
 
 #### [KindleButler](https://github.com/AcidWeb/KindleButler)
 
-Both USB and SSH upload is working correctly. In both cases covers will be displayed in library view on newer Kindle models.
+Both USB and SSH upload is working correctly. In both cases, covers will be displayed in library view on newer Kindle models.
 
 #### Send to Kindle
 
@@ -24,7 +24,7 @@ As long MOBI is smaller than 50MB this method **should** work correctly. Book wi
 
 #### Manual USB upload
 
-Upload it like normal book.
+Upload it like a normal book.
 
 #### [Calibre](http://calibre-ebook.com/)
 
