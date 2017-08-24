@@ -95,6 +95,19 @@ The EPUB reader does not support zooming.
 * Height: 923
 * All other: Disabled
 
+### Tolino Shine 2 HD
+**Tested by Philipp Schwarz**
+
+The EPUB reader does not support zooming.
+
+**KCC settings:**
+* Profile: Other
+* Target format: EPUB
+* Horizontal mode: A matter of taste.
+* Width: 1000
+* Height: 1301
+* All other: Disabled
+
 ***
 
 ### Cybook Bookeen Ocean
