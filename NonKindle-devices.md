@@ -95,6 +95,8 @@ The EPUB reader does not support zooming.
 * Height: 923
 * All other: Disabled
 
+***
+
 ### Tolino Shine 2 HD
 **Tested by Philipp Schwarz**
 
