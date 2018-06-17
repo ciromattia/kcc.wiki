@@ -97,10 +97,10 @@ The EPUB reader does not support zooming.
 
 ***
 
-### Tolino Shine 2 HD
-**Tested by Philipp Schwarz**
+### Tolino Shine 2 HD and Tolino Vision 4 HD
+**Tested by Philipp Schwarz and Sven Neuhaus**
 
-The EPUB reader does not support zooming.
+The EPUB readers do not support zooming.
 
 **KCC settings:**
 * Profile: Other
