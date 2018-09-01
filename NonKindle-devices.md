@@ -82,6 +82,21 @@ Due to lack of downscaling images can't be larger than the screen. That cause lo
 
 ***
 
+### Sony PRS-350
+**Tested by fiveseven808**
+
+The EPUB reader does not support images larger than screen size
+
+**KCC settings:**
+* Profile: Other
+* Target format: EPUB
+* Horizontal mode: A matter of taste.
+* Width: 590
+* Height: 755
+* All other: Disabled
+
+***
+
 ### Tolino Shine
 **Tested by Vasilij Schneidermann**
 
