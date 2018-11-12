@@ -23,6 +23,20 @@ Only portrait mode. No zoom options are available but they are not needed if hig
 
 ***
 
+### Cybook Bookeen Ocean
+**Tested by Alex Preoteasa**
+
+* Profile: Other
+* Target Format: EPUB
+* Horizontal Mode: I prefer it on, up to you.
+* Width: 820
+* Height: 950
+* W/B margins: I prefer checked, makes it easy to further optimize scaling.
+
+This produces a usable file for an 8" 768*1024-resolution e-reader.
+
+***
+
 ### Nook Color
 **Tested by wzrds3**
 
@@ -67,80 +81,6 @@ This model don't have any zoom options but is still usable if high quality sourc
 
 ***
 
-### Sony PRS-T3
-**Tested by Wimi_Bussard**
-
-Due to lack of downscaling images can't be larger than the screen. That cause low quality of zoom.
-
-**KCC settings:**
-* Profile: Other
-* Target format: EPUB
-* Horizontal mode: A matter of taste.
-* Width: 758
-* Height: 934
-* All other: Disabled
-
-***
-
-### Sony PRS-350
-**Tested by fiveseven808**
-
-The EPUB reader does not support images larger than screen size
-
-**KCC settings:**
-* Profile: Other
-* Target format: EPUB
-* Horizontal mode: A matter of taste.
-* Width: 590
-* Height: 755
-* All other: Disabled
-
-***
-
-### Tolino Shine
-**Tested by Vasilij Schneidermann**
-
-The EPUB reader does not support zooming.
-
-**KCC settings:**
-* Profile: Other
-* Target format: EPUB
-* Horizontal mode: A matter of taste.
-* Width: 692
-* Height: 923
-* All other: Disabled
-
-***
-
-### Tolino Shine 2 HD and Tolino Vision 4 HD
-**Tested by Philipp Schwarz and Sven Neuhaus**
-
-The EPUB readers do not support zooming.
-
-**KCC settings:**
-* Profile: Other
-* Target format: EPUB
-* Horizontal mode: A matter of taste.
-* Width: 1000
-* Height: 1301
-* All other: Disabled
-
-***
-
-### Cybook Bookeen Ocean
-**Tested by Alex Preoteasa**
-
-* Profile: Other
-* Target Format: EPUB
-* Horizontal Mode: I prefer it on, up to you.
-* Width: 820
-* Height: 950
-* W/B margins: I prefer checked, makes it easy to further optimize scaling.
-
-This produces a usable file for an 8" 768*1024-resolution e-reader.
-
-***
-
 ### Pocketbook InkPad 3
 **Tested by jossspirit**
 1404 & 1872 x 97,5% to to keep the small edges uniform 
@@ -153,3 +93,65 @@ This produces a usable file for an 8" 768*1024-resolution e-reader.
 * Stretch/Upscale : Checked (With the size of the INKPAD 3, i think it's better to checked, but do like you prefer)
 * Gamma : Auto
 * All other: Disabled
+
+***
+
+### Sony PRS-T3
+**Tested by Wimi_Bussard**
+
+Due to lack of downscaling images can't be larger than the screen. That cause low quality of zoom.
+
+**KCC settings:**
+* **Profile:** Other
+* **Target format:** EPUB
+* **Horizontal mode:** A matter of taste.
+* **Width:** 758
+* **Height:** 934
+* **All other:** Disabled
+
+***
+
+### Sony PRS-350
+**Tested by fiveseven808**
+
+The EPUB reader does not support images larger than screen size
+
+**KCC settings:**
+* **Profile:** Other
+* **Target format:** EPUB
+* **Horizontal mode:** A matter of taste.
+* **Width:** 590
+* **Height:** 755
+* **All other:** Disabled
+
+***
+
+### Tolino Shine
+**Tested by Vasilij Schneidermann**
+
+The EPUB reader does not support zooming.
+
+**KCC settings:**
+* **Profile:** Other
+* **Target format:** EPUB
+* **Horizontal mode:** A matter of taste.
+* **Width:** 692
+* **Height:** 923
+* **All other:** Disabled
+
+***
+
+### Tolino Shine 2 HD and Tolino Vision 4 HD
+**Tested by Philipp Schwarz and Sven Neuhaus**
+
+The EPUB readers do not support zooming.
+
+**KCC settings:**
+* **Profile:** Other
+* **Target format:** EPUB
+* **Horizontal mode:** A matter of taste.
+* **Width**: 1000
+* **Height:** 1301
+* **All other:** Disabled
+
+***
