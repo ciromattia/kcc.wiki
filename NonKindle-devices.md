@@ -138,3 +138,16 @@ The EPUB readers do not support zooming.
 * W/B margins: I prefer checked, makes it easy to further optimize scaling.
 
 This produces a usable file for an 8" 768*1024-resolution e-reader.
+
+
+### Pocketbook InkPad 3
+
+* Profile: Other
+* Target format: EPUB
+* Width: 1369
+* Height: 1825
+* Manga mode : Checked (I read manga ! :D )
+* Spread splitter : Checked 
+* Stretch/Upscale : Checked (With the size of the INKPAD 3, i think it's better to checked, but do like you prefer)
+* Gamma : Auto
+* All other: Disabled
