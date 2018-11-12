@@ -83,6 +83,7 @@ This model don't have any zoom options but is still usable if high quality sourc
 
 ### Pocketbook InkPad 3
 **Tested by jossspirit**
+
 1404 & 1872 x 97,5% to to keep the small edges uniform 
 * **Profile:** Other
 * **Target** format: EPUB
