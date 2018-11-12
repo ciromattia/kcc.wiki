@@ -143,11 +143,11 @@ This produces a usable file for an 8" 768*1024-resolution e-reader.
 
 ### Pocketbook InkPad 3
 **Tested by jossspirit**
-
+1404 & 1872 x 97,5% to to keep the small edges uniform 
 * Profile: Other
 * Target format: EPUB
-* Width: 1369 (1404x0,975 to to keep the small edges uniform )
-* Height: 1825 (1872x0,975 to to keep the small edges uniform )
+* Width: 1369
+* Height: 1825
 * Manga mode : Checked (I read manga ! :D )
 * Spread splitter : Checked 
 * Stretch/Upscale : Checked (With the size of the INKPAD 3, i think it's better to checked, but do like you prefer)
