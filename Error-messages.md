@@ -8,6 +8,7 @@
 
 ### Source directory is empty
 * Selected directory don't contain any image files.
+  * You cannot use the 'directory' feature with e.g. CBR files. Add them manually by multi-selection via "Add File"
 
 ### Failed to extract images from PDF file
 * PDF file has too complex structure.
