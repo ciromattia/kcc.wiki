@@ -30,3 +30,4 @@
 
 ### Not enough disk space to perform the conversion.
 * There is not enough space on the disk that store temporary files.
+  * you may try to start the tool with a different temporary directory e.g. on MacOS `TMPDIR=/Volumes/exchange/tmp open /Applications/Kindle\ Comic\ Converter.app`
