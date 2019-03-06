@@ -6,7 +6,6 @@ Currently following [ComicRack](http://comicrack.cyolito.com/) metadata fields a
 * Names declared in fields: _Writer_, _Penciller_, _Inker_ and _Colorist_ will be used as book authors.
 * _Bookmarks_ will be used to create TOC if input archive have a flat directory structure.
 * _Summary_ field will be used as book description.
-* _ScanInformation_ field can store [[MCD series ID|Manga Cover Database support]].
 
 KCC have build-in simple metadata editor.
 
@@ -24,7 +23,6 @@ Sample ```ComicInfo.xml``` file:
    <Series>Dragon Ball</Series>
    <Volume>1</Volume>
    <Writer>Akira Toriyama</Writer>
-   <ScanInformation>MCD(3106)</ScanInformation>
    <Pages>
       <Page Image="0" Bookmark="Cover"/>
       <Page Image="4" Bookmark="Table of Contents"/>
