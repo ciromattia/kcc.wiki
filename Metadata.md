@@ -21,7 +21,6 @@ After opening KCC, click the Editor button and select the Comic Book package you
 * Penceiller
 * Inker
 * Colorist
-* [[Manga Cover Database ID|Manga-Cover-Database-support]]
 
 ## Adding complex metadata
 
