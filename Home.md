@@ -11,7 +11,6 @@
 * [[HQ Panel View|HQ Panel View]]
 * [[Metadata|Metadata]]
 * [[ComicRack metadata|ComicRack metadata]]
-* [[Manga Cover Database support|Manga Cover Database support]]
 * [[Non-Kindle devices|NonKindle devices]]
 
 ## Other
