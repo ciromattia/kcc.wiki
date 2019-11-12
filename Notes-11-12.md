@@ -6,7 +6,7 @@ Top-down, isometric
 Rogue-like, randomly generated levels from blocks of rooms
 
 **Powers/Weapons:**
-Stealth traps as weapons?
+Stealth traps as weapons?/n
 Laser guns - Not assigned to character, pickup-able from aliens/guards
 Melee weapons - Each character has a default swipe/kick/punch
 Character-based power: Projectile?
