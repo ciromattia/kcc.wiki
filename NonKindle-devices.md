@@ -158,7 +158,7 @@ The EPUB readers do not support zooming.
 ***
 ### Tolino Vision 5
 
-**Tested by Mikuro2332
+**Tested by Mikuro2332**
 
 The EPUB reader does not support zooming.
 
