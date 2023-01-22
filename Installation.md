@@ -3,6 +3,7 @@ You can find the latest binary at the following link:
 
 - **https://github.com/ciromattia/kcc/releases**
 - flatpak : https://flathub.org/apps/details/io.github.ciromattia.kcc
+- Docker: https://github.com/ciromattia/kcc/pkgs/container/kcc
 
 #### MacOS installation    
 ##### x86_64 version
