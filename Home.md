@@ -1,6 +1,7 @@
 ## Get Started
 
 * [[Important tips|Important tips]]
+* [[Installation|Installation]]
 * [[Uploading output files|Uploading output files]]
 * [[FAQ|FAQ]]
 
