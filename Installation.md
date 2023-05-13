@@ -24,7 +24,7 @@ Or you could also have a look at this other project:
 https://github.com/celogeek/go-comic-converter
 
 ### FLATPAK 
-to use `kcc-c2e` or `kcc-c2p`, us this command
+to use `kcc-c2e` or `kcc-c2p`, use this command
 
 
 ```bash
