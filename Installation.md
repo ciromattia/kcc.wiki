@@ -25,8 +25,7 @@ sudo cp "/Applications/Kindle Previewer 3.app/Contents/lib/fc/bin/kindlegen" /us
 ##### M1/M2 arm64 version
 
 Building is not available in github on M1 arch.  
-See this building method, to build it locally:  
-_Originally posted by @celogeek in https://github.com/darodi/kcc/issues/4#issuecomment-1364553511_
+See this building method, to build it locally:  [[How to build M1|How to build M1]]
 
 Or you could also have a look at this other project:
 https://github.com/celogeek/go-comic-converter
