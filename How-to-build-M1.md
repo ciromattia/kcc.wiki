@@ -58,5 +58,3 @@ git stash pop
 rm -rf dist
 python setup.py build_binary
 ```
-
-Let me know if it works for you.
