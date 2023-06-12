@@ -1,11 +1,4 @@
-### BINARY RELEASES
-You can find the latest binary at the following link:
-
-- **https://github.com/ciromattia/kcc/releases**
-- flatpak : https://flathub.org/apps/details/io.github.ciromattia.kcc
-- Docker: https://github.com/ciromattia/kcc/pkgs/container/kcc
-
-#### 7-Zip
+### 7-Zip
 
 ##### Windows
 
@@ -15,6 +8,13 @@ Then add 7z to PATH via `setx path "%path%;C:\Program Files\7-Zip"`
 ##### Mac
 
 TODO
+
+### BINARY RELEASES
+You can find the latest binary at the following link:
+
+- **https://github.com/ciromattia/kcc/releases**
+- flatpak : https://flathub.org/apps/details/io.github.ciromattia.kcc
+- Docker: https://github.com/ciromattia/kcc/pkgs/container/kcc
 
 #### MacOS installation    
 ##### x86_64 version
