@@ -21,7 +21,7 @@ $ brew update
 $ brew install p7zip
 ```
 
-### BINARY RELEASES
+### DOWNLOADS
 You can find the latest binary at the following link:
 
 - **https://github.com/ciromattia/kcc/releases**
