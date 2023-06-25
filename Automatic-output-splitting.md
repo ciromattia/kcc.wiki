@@ -1,7 +1,5 @@
 Source directories/archives need to use one of three directory structures.
 
-The most common issue is having a cover image and individual chapter folders on the same level. Move the cover image into the first chapter's folder, renaming as necessary to ensure it is first in the file order.
-
 Due to limitations of **KindleGen** and **Kindle** itself maximal size of output file is limited by KCC.
 Input will be automatically split into multiple _MOBI_ files if the correct file structure is used.
 
