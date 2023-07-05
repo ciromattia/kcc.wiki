@@ -28,6 +28,10 @@ You can find the latest binary at the following link:
 - flatpak : https://flathub.org/apps/details/io.github.ciromattia.kcc
 - Docker: https://github.com/ciromattia/kcc/pkgs/container/kcc
 
+#### Windows installation 
+If you are using `Windows 11` and it says "Search application in store?" when you open the `.exe` file,
+try using `Windows 8` compatibility mode.
+
 #### MacOS installation    
 ##### x86_64 version
 see: KindleComicConverter_osx_*.dmg in **https://github.com/ciromattia/kcc/releases**   
