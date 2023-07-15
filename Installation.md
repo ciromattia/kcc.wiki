@@ -26,6 +26,11 @@ $ brew install p7zip
 
 Move `kindlegen.exe` from Kindle Previewer into the same folder as KCC.
 
+It can be found in [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011)
+`Amazon Kindle Previewer 3 Folder\lib\fc\bin`, the usual location in windows is in windows is `C:\Users\user\AppData\Local\Amazon\Kindle Previewer 3\lib\fc\bin\`
+
+There have been some reports that the latest bundled version of kindlegen sometimes hangs, if that happens download an [older release](https://github.com/ciromattia/kcc/issues/402).
+
 ### Mac
 And to fix the KindleGen missing warning, with [Homebrew](https://brew.sh/) installed:
 
