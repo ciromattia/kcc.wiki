@@ -38,11 +38,10 @@ Install [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&nod
 sudo cp "/Applications/Kindle Previewer 3.app/Contents/lib/fc/bin/kindlegen" /usr/local/bin/
 ```
 
-Alternatively, with [Homebrew](https://brew.sh/) installed:
+Alternatively, with [Homebrew](https://brew.sh/) installed, to get an older version of kindlegen
 
 ```bash
-brew install --cask kindle-previewer
-sudo cp "/Applications/Kindle Previewer 3.app/Contents/lib/fc/bin/kindlegen" /usr/local/bin/
+brew install --cask kindle-comic-creator
 ```
 
 ## DOWNLOADS
