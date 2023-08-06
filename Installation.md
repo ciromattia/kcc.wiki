@@ -33,13 +33,11 @@ It can be found in [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?
 There have been some reports that the latest bundled version of kindlegen sometimes hangs, if that happens download an [older release](https://github.com/ciromattia/kcc/issues/402).
 
 ### Mac
-Install [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011). Then:
+Install [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011) for the latest version of KindleGen.
 
-```zsh
-sudo cp "/Applications/Kindle Previewer 3.app/Contents/lib/fc/bin/kindlegen" /usr/local/bin/
-```
+An older version is available in [Kindle Comic Creator](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011)
 
-Alternatively, with [Homebrew](https://brew.sh/) installed, to get an older version of kindlegen
+Alternatively, with [Homebrew](https://brew.sh/) installed,
 
 ```bash
 brew install --cask kindle-comic-creator
