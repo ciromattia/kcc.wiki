@@ -22,7 +22,7 @@ Move `kindlegen.exe` into the same folder as `KCC*.exe` (probably your downloads
 
 It can be found in [Kindle Comic Creator](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011) at `%LOCALAPPDATA%\Amazon\KC2\`
 
-A newer version of `kindlegen.exe` is available archived at: https://github.com/ciromattia/kcc/issues/402
+A newer version of `kindlegen.exe` is available archived at: https://github.com/ciromattia/kcc/issues/371#issuecomment-681305156
 
 The absolute latest version of it is available in Kindle Previewer, but it's currently buggy as of v3.72 so this version is not recommended. 
 
