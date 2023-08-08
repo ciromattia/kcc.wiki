@@ -18,7 +18,7 @@ brew install unar
 
 ### Windows
 
-Move `kindlegen.exe` into the same folder as `KCC*.exe`.
+Move `kindlegen.exe` into the same folder as `KCC*.exe` (probably your downloads folder).
 
 It can be found in [Kindle Comic Creator](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011) at `%LOCALAPPDATA%\Amazon\KC2\`
 
