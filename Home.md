@@ -2,7 +2,6 @@
 
 * [[Important tips|Important tips]]
 * [[Installation|Installation]]
-   * [[How to build M1|How to build M1]]
 * [[Uploading output files|Uploading output files]]
 * [[FAQ|FAQ]]
 
