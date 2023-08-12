@@ -16,18 +16,15 @@ brew install unar
 
 ## Kindlegen
 
+Install either [Kindle Comic Creator (KC2)](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011) (older, more stable, faster) or [Kindle Previewer 3 (KP3)](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011) (latest). KCC will automatically detect `KindleGen` from these programs, prioritizing KC2.
+
 ### Windows
 
-Move `kindlegen.exe` into the same folder as `KCC*.exe` (probably your downloads folder).
+KindleGen may hang when converting multiple comics in a row with KP3 v3.72 so this version is not recommended. (no problem with version 3.71.1) 
 
-It can be found in [Kindle Comic Creator](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011) at `%LOCALAPPDATA%\Amazon\KC2\`
-
-The absolute latest version of it is available in [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011), but may hang when converting multiple comics in a row as of v3.72 so this version is not recommended. (no problem with version 3.71.1) It is located at `%LOCALAPPDATA%\Amazon\Kindle Previewer 3\lib\fc\bin\`
+Alternatively, you may move `kindlegen.exe` into the same folder as `kcc_*.*.*.exe` (probably your downloads folder).
 
 ### Mac
-Install [Kindle Previewer](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011) for the latest version of KindleGen.
-
-An older version is available in [Kindle Comic Creator](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011)
 
 Alternatively, with [Homebrew](https://brew.sh/) installed,
 
