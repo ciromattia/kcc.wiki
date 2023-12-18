@@ -25,7 +25,7 @@ An older version of KindleGen can be automatically detected from [Kindle Comic C
 On Windows, KCC is very finicky with `exe` placement. If you still have issues, manually copy `kindlegen.exe` into the same folder as `KCC_*.exe`
 
 ### Linux
-For [flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version, please put `kindlegen_linux_i386` in `~/.var/app/io.github.ciromattia.kcc/data/kindlegen`
+For [flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  download `kindlegen_linux_2.6_i386_v2.9` and move the executable `kindlegen` to `~/.var/app/io.github.ciromattia.kcc/data/`
 
 
 ## DOWNLOADS
