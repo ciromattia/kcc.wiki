@@ -27,6 +27,8 @@ On Windows, KCC is very finicky with `exe` placement. If you still have issues, 
 ### Linux
 For [flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  download `kindlegen_linux_2.6_i386_v2.9` and move the executable `kindlegen` to `~/.var/app/io.github.ciromattia.kcc/data/`
 
+If MOBI conversion gets stuck please use flatseal and add host filesystem permission.
+
 
 ## DOWNLOADS
 You can find the latest binary at the following link:
