@@ -37,6 +37,8 @@ For [flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  downl
 
 **If MOBI conversion gets stuck please use flatseal and add host filesystem permission.**
 
+For AppImage place `kindlegen` in `usr/local/bin`. This may not work on Steam Deck.
+
 
 ## DOWNLOADS
 You can find the latest binary at the following link:
