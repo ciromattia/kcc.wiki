@@ -182,7 +182,7 @@ The EPUB reader does not support zooming.
 
 * **Profile:** Other
 * **Manga mode:** Checked
-* **Stretch/Upscale:** Indeterminate
+* **Stretch/Upscale:** Checked 
 * **Width:** 1404
 * **Height:** 1872
 
