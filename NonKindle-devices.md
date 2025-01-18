@@ -173,3 +173,19 @@ The EPUB reader does not support zooming.
 * **All other:** Disabled
 
 ***
+
+### Hanvon N10 mini 2024
+
+**Test by Alsomail**
+
+**KCC settings:**
+
+* **Profile:** Other
+* **Manga mode: **Checked
+* **Stretch/Upscale: **Indeterminate
+* **Width: **1404
+* **Height: **1872
+
+This produces a usable file for an 7.8" 1404*1872-resolution 300-ppi link.
+
+***
