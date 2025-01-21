@@ -45,6 +45,8 @@ For [Flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  downl
 $ cp -R kindlegen ~/.var/app/io.github.ciromattia.kcc/data/ && sudo chmod a+x ~/.var/app/io.github.ciromattia.kcc/data/kindlegen
 ```
 
+If you are using the Flatpak version, install [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal), a tool for managing permissions of applications installed via Flatpak. Use it to grant KCC the `All system files` permission.
+
 For **AppImage** place `kindlegen` in `/usr/local/bin` or `~/.local/bin`:
 
 
