@@ -37,6 +37,8 @@ You can find `kindlegen.exe` by:
 4) Go to `lib/fc/bin` folder until you find `kindlegen.exe`
 5) Copy `kindlegen.exe` next to `KCC.exe`
 
+Video version (please subscribe): https://www.youtube.com/watch?v=u2DA2Y_Qrts
+
 ### Linux
 For [Flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  download `kindlegen_linux_2.6_i386_v2.9` and move the executable `kindlegen` to `~/.var/app/io.github.ciromattia.kcc/data/`:
 
