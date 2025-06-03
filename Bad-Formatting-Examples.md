@@ -16,7 +16,7 @@ demonstrated here with the Humble Bundle version:
 ![IMG_1507-0002](https://github.com/user-attachments/assets/64823c30-dbd6-44b9-80bb-d0993a90928d)
 
 Incorrect black levels causes manga to look faded and washed out, and is a lot harder to see and can cause eyestrain.
-The effect is even more pronounced on eink vs LCD since it's already lower contrast.
+E-ink is already lower contrast than LCD, there's no need to make the contrast even lower with non-black images in manga.
 
 2) Unneccesary margins, usually at the bottom
 
