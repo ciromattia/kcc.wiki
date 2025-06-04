@@ -25,7 +25,10 @@ E-ink is already lower contrast than LCD, there's no need to make the contrast e
 ![IMG_1507-0009](https://github.com/user-attachments/assets/97316ea4-0f2e-403c-88c8-1671b201b79e)
 
 Manga should be fullscreen, since most Kindles are much smaller than physical paper volumes.
-I've even seen cases where margins are added on all 4 sides, not just the bottom.
+I've even seen cases where margins are added on all 4 sides, not just the bottom:
+
+![IMG_1507-0011](https://github.com/user-attachments/assets/d1124d41-a3a5-4533-a251-41ec63b05fcf)
+
 
 3. Inferior image quality
 
@@ -71,3 +74,7 @@ which throws off the alignment off all further pages. The spine should have whit
 
 
 ![IMG_1507-0006](https://github.com/user-attachments/assets/0bdcd391-7928-4725-bb2d-6145ba8da9f4)
+
+6) gaps between spreads
+
+![IMG_1507-0010](https://github.com/user-attachments/assets/945ae008-e894-48fe-b881-35199c098e9b)
