@@ -1,4 +1,4 @@
-Here are some formatting issues I've observed in some Kindle Store manga. 
+Here are some formatting issues I've observed in some Kindle Store manga. Photos are on an eink Kindle, but similar issues exist on the Kindle apps for desktop and mobile. 
 
 (Files generated with Kindle Comic Converter **do not** have these issues.)
 
