@@ -41,7 +41,9 @@ The manga that was rendered at my Kindle's native resolution from Kindle Comic C
 
 The main issue is that most manga on the Kindle Store is created with either KindleGen or Kindle Create with default settings.
 In practice, this usually means a fixed resolution of x1920 or x2250 pixels in height.
-KCC resizes directly to a kindle’s specific screen resolution, skipping that intermediate x1920 or x2250 step,
+
+
+KCC instead resizes directly to a kindle’s specific screen resolution, skipping that intermediate x1920 or x2250 step,
 gives far better results with far fewer resizing artifacts and moire.
 Moire can be a big problem due to the screen tones all manga use.
 
