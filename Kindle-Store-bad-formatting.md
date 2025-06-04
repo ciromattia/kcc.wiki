@@ -50,6 +50,8 @@ KCC instead resizes directly to a kindle’s specific screen resolution, skippin
 This gives far better results with far fewer resizing artifacts and moire.
 Moire can be a big problem due to the screen tones all manga use.
 
+It is also the only way to utilize the full x2480 resolution of the Kindle Scribe. (feature is pending)
+
 
 Moreover, the downscaler in kindlegen is very blurry, KCC uses a much sharper LANCOZ downscaler.
 
