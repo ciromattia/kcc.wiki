@@ -35,6 +35,8 @@ Here are some comparisons between manga that isn't and is rendered at the native
 
 ![IMG_1521 2](https://github.com/user-attachments/assets/83f49c3c-f322-47b5-a087-9a3bf85044cc)
 
+If the difference isn't obvious, use a larger screen or check this slideshow comparison: https://youtu.be/SnSf5Sox8c0
+
 The manga that was rendered at my Kindle's native resolution from Kindle Comic Converter is strikingly clear.
 
 The main issue is that most manga on the Kindle Store is created with either KindleGen or Kindle Create.
