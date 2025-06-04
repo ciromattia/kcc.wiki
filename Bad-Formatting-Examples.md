@@ -1,4 +1,4 @@
-Here are some formatting issues I've observed in some Kindle Store manga:
+Here are some formatting issues I've observed in some Kindle Store manga, that Kindle Comic Converter generated files avoid:
 
 1. faded black levels causing unneccessarily low contrast, which is hard to see and can cause eyestrain.
 
