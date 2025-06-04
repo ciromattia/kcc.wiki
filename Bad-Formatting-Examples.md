@@ -65,5 +65,3 @@ which throws off the alignment off all further pages. The spine should have whit
 
 
 ![IMG_1507-0006](https://github.com/user-attachments/assets/0bdcd391-7928-4725-bb2d-6145ba8da9f4)
-
-Source: https://www.youtube.com/watch?v=mPJ4CBauJ68
