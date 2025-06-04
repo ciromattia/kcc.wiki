@@ -43,8 +43,8 @@ The main issue is that most manga on the Kindle Store is created with either Kin
 In practice, this usually means a fixed resolution of x1920 or x2250 pixels in height.
 
 
-KCC instead resizes directly to a kindle’s specific screen resolution, skipping that intermediate x1920 or x2250 step,
-gives far better results with far fewer resizing artifacts and moire.
+KCC instead resizes directly to a kindle’s specific screen resolution, skipping that intermediate x1920 or x2250 step. 
+This gives far better results with far fewer resizing artifacts and moire.
 Moire can be a big problem due to the screen tones all manga use.
 
 
