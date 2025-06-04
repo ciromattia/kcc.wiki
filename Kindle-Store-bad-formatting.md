@@ -53,7 +53,7 @@ Moire can be a big problem due to the screen tones all manga use.
 It is also the only way to utilize the full x2480 resolution of the Kindle Scribe. (feature is pending)
 
 
-Moreover, the downscaler in kindlegen is very blurry, KCC uses a much sharper LANCOZ downscaler.
+Moreover, the downscaler on Kindle is very blurry, KCC uses a much sharper LANCOZ downscaler.
 
 KCC also uses technologies like MozJpeg to offer very efficient compression 
 with minimal artifacting around the text, 
