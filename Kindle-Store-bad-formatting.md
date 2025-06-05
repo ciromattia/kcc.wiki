@@ -34,6 +34,8 @@ I've even seen cases where margins are added on all 4 sides, not just the bottom
 
 Here are some comparisons between manga that isn't and is rendered at the native resolution of my Kindle. 
 
+(Any blur you see is just how the image looks, images are in focus.)
+
 ![IMG_1590](https://github.com/user-attachments/assets/e2f1c624-c240-4d62-bf43-468ca6c77ff4)
 
 
