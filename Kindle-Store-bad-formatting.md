@@ -43,6 +43,8 @@ Here are some comparisons between manga that isn't and is rendered at the native
 
 ![IMG_1521 2](https://github.com/user-attachments/assets/83f49c3c-f322-47b5-a087-9a3bf85044cc)
 
+![Untitled (12)](https://github.com/user-attachments/assets/5eb5e7b1-6476-458b-b61c-a1317dc423d0)
+
 If the difference isn't obvious, use a larger screen or check this slideshow comparison: https://drive.google.com/drive/folders/1MdzT-BNGQnecoVC6rKZUXs5ycHvaNX5R?usp=share_link
 
 Or check this video comparison: https://youtu.be/iSS9KN97qvo
