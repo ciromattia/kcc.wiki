@@ -45,6 +45,8 @@ Here are some comparisons between manga that isn't and is rendered at the native
 
 If the difference isn't obvious, use a larger screen or check this slideshow comparison: https://drive.google.com/drive/folders/1MdzT-BNGQnecoVC6rKZUXs5ycHvaNX5R?usp=share_link
 
+Or check this video comparison: https://youtu.be/iSS9KN97qvo
+
 The manga that was rendered at my Kindle's native resolution from Kindle Comic Converter is strikingly clear.
 By comparison, the other looks out of focus and blurry.
 
