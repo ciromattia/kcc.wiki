@@ -24,7 +24,9 @@ demonstrated here with the Humble Bundle version:
 Incorrect black levels causes manga to look faded and washed out, and is a lot harder to see and can cause eyestrain.
 E-ink is already lower contrast than LCD, there's no need to make the contrast even lower with non-black images in manga.
 
-## Unneccesary margins, usually at the bottom
+## Unneccesary margins
+
+Several manga like Blue Lock have margins added at the bottom.
 
 ![IMG_1507-0009](https://github.com/user-attachments/assets/97316ea4-0f2e-403c-88c8-1671b201b79e)
 
@@ -44,6 +46,8 @@ and
 
 (Any blur you see is just how the image looks, images are in focus.)
 
+![Untitled (12)](https://github.com/user-attachments/assets/5eb5e7b1-6476-458b-b61c-a1317dc423d0)
+
 ![IMG_1590](https://github.com/user-attachments/assets/e2f1c624-c240-4d62-bf43-468ca6c77ff4)
 
 
@@ -51,11 +55,6 @@ and
 
 ![IMG_1521 2](https://github.com/user-attachments/assets/83f49c3c-f322-47b5-a087-9a3bf85044cc)
 
-![Untitled (12)](https://github.com/user-attachments/assets/5eb5e7b1-6476-458b-b61c-a1317dc423d0)
-
-If the difference isn't obvious, use a larger screen or check this slideshow comparison: https://drive.google.com/drive/folders/1MdzT-BNGQnecoVC6rKZUXs5ycHvaNX5R?usp=share_link
-
-Or check this video comparison: https://youtu.be/iSS9KN97qvo
 
 The manga that was rendered at my Kindle's native resolution from Kindle Comic Converter is strikingly clear.
 By comparison, the other looks out of focus and blurry.
@@ -101,3 +100,9 @@ which throws off the alignment off all further pages. The spine should have whit
 ## Conclusion
 
 Kindle Store manga can have very bad formatting that can be fixed with Kindle Comic Converter
+
+## Source
+
+https://drive.google.com/drive/folders/1MdzT-BNGQnecoVC6rKZUXs5ycHvaNX5R?usp=share_link
+
+https://youtu.be/iSS9KN97qvo
