@@ -106,3 +106,5 @@ Kindle Store manga can have very bad formatting that can be fixed with Kindle Co
 https://drive.google.com/drive/folders/1MdzT-BNGQnecoVC6rKZUXs5ycHvaNX5R?usp=share_link
 
 https://youtu.be/iSS9KN97qvo
+
+https://youtu.be/mPJ4CBauJ68
