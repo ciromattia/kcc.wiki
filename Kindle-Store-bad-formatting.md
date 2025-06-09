@@ -39,6 +39,9 @@ And yes, the margins are visible on Kindle for PC too:
 
 ![image](https://github.com/user-attachments/assets/5fb4bca5-3215-42fe-947f-d7c92b77cd2d)
 
+![image](https://github.com/user-attachments/assets/39e64cb5-959c-4530-b9a8-fe8058b17f58)
+
+
 
 
 
