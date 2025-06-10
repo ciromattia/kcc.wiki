@@ -37,7 +37,7 @@ I've even seen cases where margins are added on all 4 sides, not just the bottom
 
 And yes, the margins are visible on Kindle for PC too (just at the bottom):
 
-![Screenshot 2025-06-10 at 8 37 48 AM](https://github.com/user-attachments/assets/a2e856bd-216e-43bd-bb39-c84436c48ddc)
+![Screenshot 2025-06-10 at 8 37 48 AM](https://github.com/user-attachments/assets/b71c4a54-aa04-420e-8ce1-028e5ddd611e)
 
 
 
