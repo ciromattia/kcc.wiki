@@ -101,6 +101,13 @@ PNG and GIF can offer much better compression for monochrome manga images than J
 
 ![IMG_1507-0007](https://github.com/user-attachments/assets/1c5e7245-c743-48e9-9e2c-26200f4ebf3b)
 
+## Screentones don't pop
+
+The screen tones look very faded on the Kindle Store compared to KCC:
+
+![Screenshot 2025-06-10 at 8 59 01 AM](https://github.com/user-attachments/assets/31ed8d42-7f67-4fa0-a6f6-f1eaf9fc42a4)
+
+
 
 ## 2 page spread alignment off by 1
 
