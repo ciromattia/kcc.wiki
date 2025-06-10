@@ -1,5 +1,7 @@
 # Kindle Store Bad Formatting Examples
 
+by: Alex Xu
+
 Here are some formatting issues I've observed in some Kindle Store manga. Photos are of an eink Kindle, but similar issues exist on the Kindle apps for desktop and mobile. 
 
 (Files generated with Kindle Comic Converter **do not** have these issues.)
