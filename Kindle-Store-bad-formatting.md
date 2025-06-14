@@ -26,6 +26,11 @@ demonstrated here with the Humble Bundle version:
 Incorrect black levels causes manga to look faded and washed out, and is a lot harder to see and can cause eyestrain.
 E-ink is already lower contrast than LCD, there's no need to make the contrast even lower with non-black images in manga.
 
+One more comparison:
+
+![Image](https://github.com/user-attachments/assets/88afabb7-459d-4d4a-8db0-c3d9ea4c515e)
+
+
 ## Unneccesary margins
 
 Several manga like Blue Lock have margins added at the bottom.
