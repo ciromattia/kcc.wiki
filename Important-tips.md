@@ -16,7 +16,7 @@
 * KCC support both cut and uncut chapters. In second case program expects parts of a single chapter per directory.
 
 ### USB upload:
-* It's recommended to drag and drop the final mobi/epub directly into the `documents` folder on your Kindle.
+* It's recommended to drag and drop the final mobi directly into the `documents` folder on your Kindle.
 Users have reported using Calibre incorrectly and breaking the formatting the mobi, causing large margins and slow page turns.
 * If you are on macOS and use a 2022+ Kindle, use Amazon USB File Transfer (no login). Android File Transfer was previously reccomended but is much worse. 
 OpenMTP might also work.
