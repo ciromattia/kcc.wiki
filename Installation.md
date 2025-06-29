@@ -42,6 +42,8 @@ Video version (please subscribe): https://www.youtube.com/watch?v=u2DA2Y_Qrts
 ### Linux
 For [Flatpak](https://flathub.org/apps/io.github.ciromattia.kcc) version,  download `kindlegen_linux_2.6_i386_v2.9` and move the executable `kindlegen` to `~/.var/app/io.github.ciromattia.kcc/data/`:
 
+https://github.com/flathub/io.github.ciromattia.kcc/blob/master/README.md
+
 
 ```bash
 $ sudo chmod a+x ~/.var/app/io.github.ciromattia.kcc/data/kindlegen
