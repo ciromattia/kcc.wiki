@@ -17,6 +17,7 @@ with [Homebrew](https://brew.sh/) installed
 ```
 brew install p7zip
 brew install unar
+brew install sevenzip
 ```
 
 ## KindleGen
