@@ -20,6 +20,9 @@ brew install unar
 brew install sevenzip
 ```
 
+`p7zip` is for KCC 7 and earlier.
+`sevenzip` is for KCC 8+
+
 ## KindleGen
 
 ### Windows / Mac
