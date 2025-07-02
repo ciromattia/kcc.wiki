@@ -21,7 +21,8 @@ brew install sevenzip
 ```
 
 `p7zip` is for KCC 7 and earlier.
-`sevenzip` is for KCC 8+
+`sevenzip` is for KCC 8+.
+`unar` is for all versions.
 
 ## KindleGen
 
