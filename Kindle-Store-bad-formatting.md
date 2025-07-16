@@ -116,7 +116,8 @@ The screen tones look very faded on the Kindle Store compared to KCC:
 
 Here's what the print edition looks like:
 
-![IMG_1854](https://github.com/user-attachments/assets/7080a885-0546-4f9d-8155-d7b111ed9453)
+![IMG_1854 2](https://github.com/user-attachments/assets/d8fd9239-c403-4854-953d-c1529be221dc)
+
 
 
 
