@@ -6,6 +6,8 @@ Here are some formatting issues I've observed in some Kindle Store manga. Photos
 
 (Files generated with Kindle Comic Converter **do not** have these issues.)
 
+If you want to leave a comment: https://github.com/ciromattia/kcc/discussions/1033
+
 ## Faded Black Levels
 
 This causes unneccessarily low contrast, which is hard to see and can cause eyestrain.
@@ -135,6 +137,8 @@ which throws off the alignment off all further pages. The spine should have whit
 ## Conclusion
 
 Kindle Store manga can have very bad formatting that can be fixed with Kindle Comic Converter
+
+If you want to leave a comment: https://github.com/ciromattia/kcc/discussions/1033
 
 ## Source
 
