@@ -1,4 +1,4 @@
-#### Why option to create MOBI is not available?
+#### Why is the option to create MOBI not available?
 [KindleGen](http://www.amazon.com/gp/feature.html?docId=1000765211) is missing.
 * **Windows** - Download it and place `kindlegen.exe` in KCC directory.
 * **OS X** - Install it using [Brew](http://brew.sh/): `brew install --cask kindle-comic-creator`.
