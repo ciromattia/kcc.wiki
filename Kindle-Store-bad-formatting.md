@@ -67,10 +67,11 @@ Here are some comparisons between manga that
 and 
 2) **is** rendered at the native resolution of my Kindle. 
 
-<img width="1280" height="720" alt="Untitled (27)" src="https://github.com/user-attachments/assets/5e5200ad-f9b4-4976-800f-63fe0aecdcd8" />
-
 
 (Any blur you see is just how the image looks, images are in focus.)
+
+![Untitled (27)](https://github.com/user-attachments/assets/266922c2-807a-4e02-9ee3-051a5604df2c)
+
 
 ![Untitled (12)](https://github.com/user-attachments/assets/5eb5e7b1-6476-458b-b61c-a1317dc423d0)
 
