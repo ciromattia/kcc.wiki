@@ -15,6 +15,7 @@ No. Calibre doesn't properly support fixed layout EPUB/MOBI, so modifying KCC ou
 
 ### Metadata:
 * Build-in editor should be used only with archives **not** created by KCC. Workflow: Files -> KCC -> CBZ -> KCC -> MOBI will **not** produce valid output.
+* Note that there is a "Default Author" textfield (since [v7.1.2](https://github.com/ciromattia/kcc/releases/tag/v7.1.2)), which will set the "author" field for all output files. (For example, this will set the `creator` tag in the `content.opf` file in an output `epub`.)
 
 ### Webtoon:
 * KCC support both cut and uncut chapters. In second case program expects parts of a single chapter per directory.
