@@ -1,23 +1,54 @@
-## Current devices
-| Profile name  | Target device |
-| ------------- | ------------- |
-| KO | Kindle Oasis 2/3 |
-| KV | Kindle Paperwhite 3/4/Voyage/Oasis |
-| KPW | Kindle Paperwhite 1/2 |
-| K578 | Kindle |
-| KoF | Kobo Forma |
-| KoAO | Kobo Aura ONE |
-| KoAH2O | Kobo Aura H2O |
-| KoAHD | Kobo Aura HD |
-| KoA | Kobo Aura |
+## Kindle
 
-## Older devices
-| Profile name  | Target device |
-| ------------- | ------------- |
-| K34  | Kindle Keyboard/Touch  |
-| KDX  | Kindle DX/DXG  |
-| K2  | Kindle 2  |
-| K1  | Kindle 1  |
-| KoGHD | Kobo Glo HD |
+| Profile name | Target device |
+|--------------|---------------|
+| K1 | Kindle 1 |
+| K2 | Kindle 2 |
+| K11 | Kindle 11 |
+| K34 | Kindle Keyboard / Touch |
+| K57 | Kindle 5 / 7 |
+| K810 | Kindle 8 / 10 |
+| KPW | Kindle Paperwhite 1 / 2 |
+| KPW34 | Kindle Paperwhite 3 / 4 |
+| KPW5 | Kindle Paperwhite 5 / Signature Edition |
+| KV | Kindle Voyage |
+| KO | Kindle Oasis 2 / 3, Paperwhite 12 |
+| KCS | Kindle Colorsoft |
+| KS1860 | Kindle (1860 × 1920) |
+| KS1920 | Kindle (1920 × 1920) |
+| KS | Kindle Scribe 1 / 2 |
+| KS3 | Kindle Scribe 3 |
+| KSCS | Kindle Scribe Colorsoft |
+
+## Kobo
+
+| Profile name | Target device |
+|--------------|---------------|
+| KoMT | Kobo Mini / Touch |
 | KoG | Kobo Glo |
-| KoMT | Kobo Mini/Touch |
+| KoGHD | Kobo Glo HD |
+| KoA | Kobo Aura |
+| KoAHD | Kobo Aura HD |
+| KoAH2O | Kobo Aura H2O |
+| KoAO | Kobo Aura ONE |
+| KoN | Kobo Nia |
+| KoC | Kobo Clara HD / Clara 2E |
+| KoCC | Kobo Clara Colour |
+| KoL | Kobo Libra H2O / Libra 2 |
+| KoLC | Kobo Libra Colour |
+| KoF | Kobo Forma |
+| KoS | Kobo Sage |
+| KoE | Kobo Elipsa |
+
+## reMarkable
+
+| Profile name | Target device |
+|--------------|---------------|
+| Rmk1 | reMarkable 1 |
+| Rmk2 | reMarkable 2 |
+| RmkPP | reMarkable Paper Pro |
+| RmkPPMove | reMarkable Paper Pro Move |
+
+***
+
+Source: [`kindlecomicconverter/image.py`](https://github.com/ciromattia/kcc/blob/master/kindlecomicconverter/image.py)
