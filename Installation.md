@@ -85,16 +85,8 @@ If you can't open the last beta, fix it with:
 
 ##### M1/M2 arm64 version
 
-GitHub Actions does not currently build on Apple Silicon. The provided DMG `.app` runs under Rosetta. M1 runners will be available by 2024.
- 
-The Apple Silicon compatible fork is available here if you want to [run it from source](#install-from-source) natively:  
+KindleGen still runs under Rosetta.
 
-https://github.com/ciromattia/kcc/pull/523
-
-It only run ~10 seconds faster per volume compared to the packaged version available via Rosetta, since KindleGen still runs under Rosetta.
-
-Or you could also have a look at this other project:
-https://github.com/celogeek/go-comic-converter
 
 ### Linux
 
