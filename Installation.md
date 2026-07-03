@@ -28,7 +28,7 @@ If you don't want to use homebrew, you can install it manually following: https:
 
 ### Linux
 
-Install `unrar` and `7z`
+Install `unrar` and `7z` and `bsdtar`
 
 ## KindleGen
 
