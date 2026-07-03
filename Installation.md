@@ -26,6 +26,10 @@ brew install sevenzip
 
 If you don't want to use homebrew, you can install it manually following: https://www.youtube.com/watch?v=zZs2voIy9Bo
 
+### Linux
+
+Install `unrar` and `7z`
+
 ## KindleGen
 
 ### Windows / Mac
