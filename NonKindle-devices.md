@@ -97,6 +97,27 @@ This model don't have any zoom options but is still usable if high quality sourc
 
 ***
 
+### PocketBook Verse Pro Color
+**Tested by QuadPiece**
+
+The PocketBook Verse Pro Color will read "ComicInfo.xml" from CBZ files, so it's best to set a series name using the metadata editor.  
+If a series name is present in CBZ files, the files will be correctly grouped under "Series" in the library.
+
+* **Profile:** Other
+* **Target** format: CBZ
+* **Width:** 1072
+* **Height:** 1448
+* **Manga mode :** Checked
+* **W/B margins:** Indeterminate
+* **JPEG/PNG/mozJpeg:** Checked
+* **Spread splitter:** Checked 
+* **No rotate:** Checked 
+* **Color mode:** Checked 
+* **Metadata Title:** Checked 
+* **All other:** Unckecked/Default
+
+***
+
 ### Sony PRS-T3
 **Tested by Wimi_Bussard**
 
