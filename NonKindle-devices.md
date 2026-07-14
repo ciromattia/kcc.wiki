@@ -114,6 +114,7 @@ If a series name is present in CBZ files, the files will be correctly grouped un
 * **No rotate:** Checked 
 * **Color mode:** Checked 
 * **Metadata Title:** Checked 
+* **Keep ComicInfo.xml:** Checked 
 * **All other:** Unckecked/Default
 
 ***
