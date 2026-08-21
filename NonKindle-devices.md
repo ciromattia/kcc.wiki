@@ -211,3 +211,20 @@ The EPUB reader does not support zooming.
 This produces a usable file for an 7.8" 1404*1872-resolution 300-ppi link.
 
 ***
+
+### Pocketbook 700 Era Lite
+
+**Test by matko**
+
+**KCC settings:**
+
+* **Profile:** Other
+* **Target format:** CBZ
+* **Manga mode:** Checked
+* **Spread splitter:** Checked
+* **Stretch/Upscale:** Checked
+* **Cropping mode:** Checked
+* **Width:** 1264
+* **Height:** 1680
+
+***
