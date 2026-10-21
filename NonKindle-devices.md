@@ -121,7 +121,8 @@ If a series name is present in CBZ files, the files will be correctly grouped un
 
 ### Sony PRS-T3
 
-EDIT: Reported to not work as of 10/20/2026
+> [!WARNING]
+> Reported to not work as of 10/20/2026
 
 **Tested by Wimi_Bussard**
 
@@ -139,6 +140,9 @@ Due to lack of downscaling images can't be larger than the screen. That cause lo
 
 ### Sony PRS-350
 **Tested by fiveseven808**
+
+> [!WARNING]
+> PRS-T3 reported to not work as of 10/20/2026. This is likely the same.
 
 The EPUB reader does not support images larger than screen size
 
