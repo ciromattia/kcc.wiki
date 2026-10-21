@@ -120,6 +120,9 @@ If a series name is present in CBZ files, the files will be correctly grouped un
 ***
 
 ### Sony PRS-T3
+
+EDIT: Reported to not work as of 10/20/2026
+
 **Tested by Wimi_Bussard**
 
 Due to lack of downscaling images can't be larger than the screen. That cause low quality of zoom.
