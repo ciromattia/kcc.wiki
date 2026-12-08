@@ -36,9 +36,9 @@ Install `unrar` and `7z` and `bsdtar`
 
 To use Kindle Previewer 4, released in Sept 2026, you must use KCC 11.3.0+.
 
-Install [Kindle Previewer 3 (KP3)](https://www.amazon.com/Kindle-Previewer/b?ie=UTF8&node=21381691011). KCC will automatically detect KindleGen from it.
+Install [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170). KCC will automatically detect KindleGen from it.
 
-An older version of KindleGen can be automatically detected from [Kindle Comic Creator (KC2)](https://www.amazon.com/Kindle-Comic-Creator/b?ie=UTF8&node=23496309011) as backup in case you have issues with KP3.
+An older version of KindleGen can be automatically detected from [Kindle Comic Creator (KC2)](https://kdp.amazon.com/en_US/how-to-publish-comics-graphic-novels) as backup in case you have issues or use a legacy OS like Windows 7 or macOS 10.14.
 
 On Windows, KCC is very finicky with `exe` placement. If you still have issues, manually copy `kindlegen.exe` into the same folder as `KCC_*.exe`
 
